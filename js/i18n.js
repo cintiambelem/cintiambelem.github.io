@@ -60,7 +60,7 @@ const TRANSLATIONS = {
     "recommendations.title": "Recomendações",
     "recommendations.subtitle": "O que dizem pessoas que trabalharam comigo.",
     "recommendations.linkedin": "Ver no LinkedIn ↗",
-    "recommendations.originalNote": "",
+    "recommendations.translationNote": "",
 
     "contact.title": "Vamos <span>conversar</span>?",
     "contact.text": "Aberta a conversas sobre oportunidades e projetos backend. O caminho mais rápido é o LinkedIn.",
@@ -128,7 +128,7 @@ const TRANSLATIONS = {
     "recommendations.title": "Recommendations",
     "recommendations.subtitle": "What people who worked with me say.",
     "recommendations.linkedin": "See on LinkedIn ↗",
-    "recommendations.originalNote": "Original text in Portuguese",
+    "recommendations.translationNote": "Translated from the original in Portuguese",
 
     "contact.title": "Let's <span>talk</span>",
     "contact.text": "Open to conversations about backend opportunities and projects. The fastest way to reach me is LinkedIn.",
