@@ -72,6 +72,7 @@ nav ul a:hover,nav ul a:focus-visible{color:var(--ink);border-color:var(--y);out
 .head{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:16px;margin-bottom:28px}
 .head p{color:var(--mute)}
 .filters{display:flex;flex-wrap:wrap;gap:8px}
+.filters[hidden]{display:none}
 .filters button{font:inherit;font-size:15px;font-weight:600;min-height:44px;padding:0 18px;border-radius:999px;border:1.5px solid var(--line);background:transparent;color:var(--ink);cursor:pointer;transition:background .2s,border-color .2s}
 .filters button:hover{border-color:var(--ink)}
 .filters button:focus-visible{outline:3px solid var(--y);outline-offset:2px}

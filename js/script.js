@@ -26,7 +26,10 @@
     let current = "Todos";
 
     function render() {
-      filters.innerHTML = FILTERS.map((f) =>
+      // Show only filters for languages that have at least one project; hide the bar if there is a single language.
+      const available = FILTERS.filter((f) => f === "Todos" || projects.some((p) => p.lang === f));
+      filters.hidden = available.length <= 2;
+      filters.innerHTML = available.map((f) =>
         `<button type="button" id="f-${f}" aria-pressed="${f === current}">${f}</button>`).join("");
 
       const visible = projects.filter((p) => current === "Todos" || p.lang === current);
