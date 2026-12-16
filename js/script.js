@@ -2,7 +2,7 @@
   "use strict";
 
   const EDUCATION = [
-    { when: "Em andamento", what: "Análise e Desenvolvimento de Sistemas", where: "UNINTER", current: true },
+    { when: "Tecnólogo", what: "Análise e Desenvolvimento de Sistemas", where: "UNINTER", current: true },
     { when: "Pós-graduação", what: "Big Data e Inteligência de Mercado", where: "ESPM" },
     { when: "Bacharelado", what: "Biblioteconomia", where: "UNIRIO" }
   ];
