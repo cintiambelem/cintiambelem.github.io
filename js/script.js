@@ -6,8 +6,8 @@
   const STORAGE_KEY = "lang";
 
   const EDUCATION = [
-    { when: { pt: "Tecnólogo", en: "Technologist degree" }, what: { pt: "Análise e Desenvolvimento de Sistemas", en: "Systems Analysis and Development" }, where: "UNINTER", current: true },
-    { when: { pt: "Pós-graduação", en: "Postgraduate specialization" }, what: { pt: "Big Data e Inteligência de Mercado", en: "Big Data and Market Intelligence" }, where: "ESPM" },
+    { when: { pt: "Tecnólogo", en: "Technologist degree" }, what: { pt: "Análise e Desenvolvimento de Sistemas", en: "Systems Analysis and Development" }, where: "UNINTER" },
+    { when: { pt: "Pós-graduação", en: "Postgraduate specialization" }, what: { pt: "MBA em Big Data e Inteligência de Mercado", en: "MBA in Big Data and Market Intelligence" }, where: "ESPM" },
     { when: { pt: "Bacharelado", en: "Bachelor's degree" }, what: { pt: "Biblioteconomia", en: "Library Science" }, where: "UNIRIO" }
   ];
   const LANGUAGE_COLORS = { Java: "#e76f00", Kotlin: "#7f52ff" };
