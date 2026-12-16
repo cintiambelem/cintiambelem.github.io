@@ -51,6 +51,20 @@
     render();
   }
 
+  function renderRecommendations() {
+    const container = document.getElementById("recs");
+    const items = typeof RECOMMENDATIONS !== "undefined" ? RECOMMENDATIONS : [];
+    const initials = (name) => name.split(" ").filter(Boolean).map((w) => w[0]).slice(0, 2).join("").toUpperCase();
+    container.innerHTML = items.map((r) => `
+      <figure class="rec">
+        <blockquote>${r.text.map((t) => `<p>${escapeHtml(t)}</p>`).join("")}</blockquote>
+        <figcaption>
+          <span class="avatar" aria-hidden="true">${escapeHtml(initials(r.author))}</span>
+          <span><strong>${escapeHtml(r.author)}</strong><small>${escapeHtml(r.role)}</small><small>${escapeHtml(r.relation)} · ${escapeHtml(r.date)}</small></span>
+        </figcaption>
+      </figure>`).join("");
+  }
+
   function setupCopyEmail() {
     const button = document.getElementById("copy");
     button.addEventListener("click", async () => {
@@ -66,5 +80,6 @@
 
   renderEducation();
   setupProjects();
+  renderRecommendations();
   setupCopyEmail();
 })();
