@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Portfólio pessoal | Cíntia Belém</title>
-<meta name="description" content="Desenvolvedora backend em Java, Kotlin e Spring, em microsserviços e monolitos.">
+<meta name="description" data-i18n-attr="content:meta.description" content="Desenvolvedora backend em Java, Kotlin e Spring, em microsserviços e monolitos.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap">
 <link rel="stylesheet" href="css/style.css">
@@ -15,26 +15,30 @@
   <div class="wrap">
     <a class="logo" href="#topo"><i></i><span>Cíntia Belém</span></a>
     <ul>
-      <li><a href="#sobre">Sobre</a></li>
-      <li><a href="#formacao">Formação</a></li>
-      <li><a href="#projetos">Projetos</a></li>
-      <li><a href="#conquistas">Conquistas</a></li>
-      <li><a href="#recomendacoes">Recomendações</a></li>
-      <li><a href="#contato">Contato</a></li>
+      <li><a href="#sobre" data-i18n="nav.about">Sobre</a></li>
+      <li><a href="#formacao" data-i18n="nav.education">Formação</a></li>
+      <li><a href="#projetos" data-i18n="nav.projects">Projetos</a></li>
+      <li><a href="#conquistas" data-i18n="nav.achievements">Conquistas</a></li>
+      <li><a href="#recomendacoes" data-i18n="nav.recommendations">Recomendações</a></li>
+      <li><a href="#contato" data-i18n="nav.contact">Contato</a></li>
     </ul>
+    <div class="lang-switch" role="group" aria-label="Idioma" data-i18n-attr="aria-label:lang.group">
+      <button type="button" data-lang="pt" lang="pt-BR" title="Português" aria-pressed="true">PT</button>
+      <button type="button" data-lang="en" lang="en" title="English" aria-pressed="false">EN</button>
+    </div>
   </div>
 </nav>
 
 <header class="hero" id="topo">
   <div class="txt">
-    <p class="role">Desenvolvedora backend</p>
+    <p class="role" data-i18n="hero.role">Desenvolvedora backend</p>
     <h1>Cíntia Belém</h1>
-    <p class="lead">Construo serviços em Java e Kotlin com Spring, em microsserviços e monolitos.</p>
+    <p class="lead" data-i18n="hero.lead">Construo serviços em Java e Kotlin com Spring, em microsserviços e monolitos.</p>
     <div class="cta">
-      <a class="btn pri" href="#projetos">Ver projetos</a>
-      <a class="btn" href="#contato">Entrar em contato</a>
+      <a class="btn pri" href="#projetos" data-i18n="hero.ctaProjects">Ver projetos</a>
+      <a class="btn" href="#contato" data-i18n="hero.ctaContact">Entrar em contato</a>
     </div>
-    <div class="stack"><span>Java</span><span>Kotlin</span><span>Spring Boot</span><span>Microsserviços</span><span>SQL Server</span><span>IA agêntica</span></div>
+    <div class="stack"><span>Java</span><span>Kotlin</span><span>Spring Boot</span><span data-i18n="hero.microservices">Microsserviços</span><span>SQL Server</span><span data-i18n="hero.agenticAi">IA agêntica</span></div>
   </div>
   <div class="art" aria-hidden="true">
     <div class="code">
@@ -51,7 +55,7 @@
     )
 }</pre>
     </div>
-    <div class="badge"><i></i>Aberta a oportunidades</div>
+    <div class="badge"><i></i><span data-i18n="hero.badge">Aberta a oportunidades</span></div>
   </div>
 </header>
 
@@ -59,27 +63,27 @@
   <div class="wrap">
     <div class="sobre">
       <div>
-        <h2>Sobre</h2>
-        <p class="big">Da gestão da informação ao código: <mark>tecnologia como condutora de mudanças</mark>.</p>
+        <h2 data-i18n="about.title">Sobre</h2>
+        <p class="big" data-i18n-html="about.headline">Da gestão da informação ao código: <mark>tecnologia como condutora de mudanças</mark>.</p>
       </div>
       <div class="body">
-        <p>Sou desenvolvedora backend e trabalho com Java, Kotlin e Spring, em microsserviços e monolitos.</p>
-        <p>Cheguei ao código depois de 8 anos em gestão da informação no ensino superior, onde liderei equipes, treinei pessoas, mapeei processos e transformei dados em relatórios e dashboards. Essa bagagem aparece no meu jeito de desenvolver: atenção à organização da informação, à documentação e a quem vai usar o sistema.</p>
-        <p>Uso IA agêntica no dia a dia de desenvolvimento, com foco em revisão crítica, testes e decisões de arquitetura que continuam sendo minhas.</p>
-        <p>Sou carioca do subúrbio, fã de Milton Nascimento e eterna caçadora de mim. Já fui revisora de textos, técnica de informática, bibliotecária, normalizadora, garçonete e vendedora. Acredito na transformação social pela educação e vejo a tecnologia como condutora dessas mudanças.</p>
+        <p data-i18n="about.p1">Sou desenvolvedora backend e trabalho com Java, Kotlin e Spring, em microsserviços e monolitos.</p>
+        <p data-i18n="about.p2">Cheguei ao código depois de 8 anos em gestão da informação no ensino superior, onde liderei equipes, treinei pessoas, mapeei processos e transformei dados em relatórios e dashboards. Essa bagagem aparece no meu jeito de desenvolver: atenção à organização da informação, à documentação e a quem vai usar o sistema.</p>
+        <p data-i18n="about.p3">Uso IA agêntica no dia a dia de desenvolvimento, com foco em revisão crítica, testes e decisões de arquitetura que continuam sendo minhas.</p>
+        <p data-i18n="about.p4">Sou carioca do subúrbio, fã de Milton Nascimento e eterna caçadora de mim. Já fui revisora de textos, técnica de informática, bibliotecária, normalizadora, garçonete e vendedora. Acredito na transformação social pela educação e vejo a tecnologia como condutora dessas mudanças.</p>
       </div>
     </div>
     <div class="facts">
-      <div><strong>8 anos</strong><span>em gestão da informação e ensino superior</span></div>
-      <div><strong>Java + Kotlin</strong><span>com Spring no backend</span></div>
-      <div><strong>3 formações</strong><span>tecnologia, dados e biblioteconomia</span></div>
+      <div><strong data-i18n="about.fact1.value">8 anos</strong><span data-i18n="about.fact1.label">em gestão da informação e ensino superior</span></div>
+      <div><strong>Java + Kotlin</strong><span data-i18n="about.fact2.label">com Spring no backend</span></div>
+      <div><strong data-i18n="about.fact3.value">3 formações</strong><span data-i18n="about.fact3.label">tecnologia, dados e biblioteconomia</span></div>
     </div>
   </div>
 </section>
 
 <section class="band alt" id="formacao">
   <div class="wrap">
-    <h2>Formação</h2>
+    <h2 data-i18n="education.title">Formação</h2>
     <div class="edu" id="edu"></div>
   </div>
 </section>
@@ -88,10 +92,10 @@
   <div class="wrap">
     <div class="head">
       <div>
-        <h2>Projetos</h2>
-        <p>Repositórios em Java, Kotlin e Spring no GitHub.</p>
+        <h2 data-i18n="projects.title">Projetos</h2>
+        <p data-i18n="projects.subtitle">Repositórios em Java, Kotlin e Spring no GitHub.</p>
       </div>
-      <div class="filters" id="filters" role="group" aria-label="Filtrar por linguagem"></div>
+      <div class="filters" id="filters" role="group" aria-label="Filtrar por linguagem" data-i18n-attr="aria-label:projects.filterGroup"></div>
     </div>
     <div class="grid" id="grid"></div>
   </div>
@@ -99,33 +103,33 @@
 
 <section class="band" id="conquistas">
   <div class="wrap">
-    <h2>Conquistas</h2>
+    <h2 data-i18n="achievements.title">Conquistas</h2>
     <article class="award">
       <div class="place">
-        <strong>3º</strong>
-        <span>lugar</span>
+        <strong data-i18n="achievements.place">3º</strong>
+        <span data-i18n="achievements.placeLabel">lugar</span>
       </div>
       <div class="award-body">
-        <p class="award-event">WoHackathon Rio · Dezembro de 2026 · Ecossistema Solana</p>
+        <p class="award-event" data-i18n="achievements.event">WoHackathon Rio · Dezembro de 2026 · Ecossistema Solana</p>
         <h3>FirstChance</h3>
-        <p>Conecta pessoas em busca da primeira experiência profissional a necessidades reais de organizações da sociedade civil. Voluntários realizam tarefas remotamente, a organização avalia o trabalho e emite um certificado assinado pela própria carteira na Solana, que qualquer pessoa pode verificar na blockchain sem depender da plataforma.</p>
+        <p data-i18n="achievements.description">Conecta pessoas em busca da primeira experiência profissional a necessidades reais de organizações da sociedade civil. Voluntários realizam tarefas remotamente, a organização avalia o trabalho e emite um certificado assinado pela própria carteira na Solana, que qualquer pessoa pode verificar na blockchain sem depender da plataforma.</p>
         <div class="award-cols">
           <div>
-            <h4>Meu papel</h4>
+            <h4 data-i18n="achievements.roleTitle">Meu papel</h4>
             <ul>
-              <li>Análise da integração da solução com a blockchain Solana</li>
-              <li>Definição das etapas rastreáveis do processo e das vantagens do uso de blockchain</li>
-              <li>Condução da discussão sobre o problema a ser resolvido</li>
-              <li>Orquestração do desenvolvimento assistido por IA</li>
-              <li>Construção do pitch</li>
+              <li data-i18n="achievements.role1">Análise da integração da solução com a blockchain Solana</li>
+              <li data-i18n="achievements.role2">Definição das etapas rastreáveis do processo e das vantagens do uso de blockchain</li>
+              <li data-i18n="achievements.role3">Condução da discussão sobre o problema a ser resolvido</li>
+              <li data-i18n="achievements.role4">Orquestração do desenvolvimento assistido por IA</li>
+              <li data-i18n="achievements.role5">Construção do pitch</li>
             </ul>
           </div>
           <div>
-            <h4>Equipe</h4>
+            <h4 data-i18n="achievements.teamTitle">Equipe</h4>
             <p>Cíntia Maria Belém, Cassiana Soares, Mariana Bastos e Vanessa de Paula</p>
           </div>
         </div>
-        <a class="btn award-link" href="https://lnkd.in/p/dZm6rCdn" target="_blank" rel="noopener">Ver anúncio da WoHackers ↗</a>
+        <a class="btn award-link" href="https://lnkd.in/p/dZm6rCdn" target="_blank" rel="noopener" data-i18n="achievements.link">Ver anúncio da WoHackers ↗</a>
       </div>
     </article>
   </div>
@@ -135,10 +139,10 @@
   <div class="wrap">
     <div class="head">
       <div>
-        <h2>Recomendações</h2>
-        <p>O que dizem pessoas que trabalharam comigo.</p>
+        <h2 data-i18n="recommendations.title">Recomendações</h2>
+        <p data-i18n="recommendations.subtitle">O que dizem pessoas que trabalharam comigo.</p>
       </div>
-      <a class="btn" href="https://www.linkedin.com/in/cintiambelem/details/recommendations/" target="_blank" rel="noopener">Ver no LinkedIn ↗</a>
+      <a class="btn" href="https://www.linkedin.com/in/cintiambelem/details/recommendations/" target="_blank" rel="noopener" data-i18n="recommendations.linkedin">Ver no LinkedIn ↗</a>
     </div>
     <div class="recs" id="recs"></div>
   </div>
@@ -147,22 +151,23 @@
 <section class="band contact" id="contato">
   <div class="wrap">
     <div>
-      <h2>Vamos <span>conversar</span>?</h2>
-      <p>Aberta a conversas sobre oportunidades e projetos backend. O caminho mais rápido é o LinkedIn.</p>
+      <h2 data-i18n-html="contact.title">Vamos <span>conversar</span>?</h2>
+      <p data-i18n="contact.text">Aberta a conversas sobre oportunidades e projetos backend. O caminho mais rápido é o LinkedIn.</p>
     </div>
     <div class="links">
       <a href="https://www.linkedin.com/in/cintiambelem/" target="_blank" rel="noopener"><span><small>LinkedIn</small><strong>in/cintiambelem</strong></span><span>↗</span></a>
       <a href="https://github.com/cintiambelem" target="_blank" rel="noopener"><span><small>GitHub</small><strong>@cintiambelem</strong></span><span>↗</span></a>
-      <a href="mailto:cintiambelem@gmail.com"><span><small>E-mail</small><strong>cintiambelem@gmail.com</strong></span><span>→</span></a>
-      <button class="copy" id="copy" type="button">Copiar e-mail</button>
+      <a href="mailto:cintiambelem@gmail.com"><span><small data-i18n="contact.email">E-mail</small><strong>cintiambelem@gmail.com</strong></span><span>→</span></a>
+      <button class="copy" id="copy" type="button" data-i18n="contact.copy">Copiar e-mail</button>
     </div>
   </div>
 </section>
 
 <footer>
-  <div class="wrap"><span>Desenvolvido por Cíntia Belém</span><span>Publicado no GitHub Pages</span></div>
+  <div class="wrap"><span data-i18n="footer.builtBy">Desenvolvido por Cíntia Belém</span><span data-i18n="footer.hosting">Publicado no GitHub Pages</span></div>
 </footer>
 
+<script src="js/i18n.js"></script>
 <script src="js/projects.js"></script>
 <script src="js/recommendations.js"></script>
 <script src="js/script.js"></script>
