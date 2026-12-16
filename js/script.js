@@ -1,48 +1,70 @@
 (function () {
   "use strict";
 
-  function createProjectCard(project) {
-    const card = document.createElement("a");
-    card.className = "card";
-    card.href = project.url;
-    card.target = "_blank";
-    card.rel = "noopener";
+  const EDUCATION = [
+    { when: "Tecnólogo", what: "Análise e Desenvolvimento de Sistemas", where: "UNINTER", current: true },
+    { when: "Pós-graduação", what: "Big Data e Inteligência de Mercado", where: "ESPM" },
+    { when: "Bacharelado", what: "Biblioteconomia", where: "UNIRIO" }
+  ];
+  const LANGUAGE_COLORS = { Java: "#e76f00", Kotlin: "#7f52ff" };
+  const FILTERS = ["Todos", "Java", "Kotlin"];
+  const EMAIL = "cintiambelem@gmail.com";
 
-    const title = document.createElement("h3");
-    title.textContent = project.name;
+  const escapeHtml = (value) => String(value).replace(/[&<>"']/g, (c) => (
+    { "&": "&amp;", "<": "&lt;", ">": "&gt;", "\"": "&quot;", "'": "&#39;" }[c]
+  ));
 
-    const description = document.createElement("p");
-    description.textContent = project.description;
-
-    const tagList = document.createElement("ul");
-    tagList.className = "tags";
-    (project.tags || []).forEach(function (tag) {
-      const item = document.createElement("li");
-      item.textContent = tag;
-      tagList.appendChild(item);
-    });
-
-    card.append(title, description, tagList);
-    return card;
+  function renderEducation() {
+    document.getElementById("edu").innerHTML = EDUCATION.map((e) => `
+      <div><small>${e.when}</small><h3>${e.what}</h3><b class="${e.current ? "now" : ""}">${e.where}</b></div>`).join("");
   }
 
-  function renderProjects() {
-    const container = document.getElementById("project-list");
+  function setupProjects() {
+    const grid = document.getElementById("grid");
+    const filters = document.getElementById("filters");
     const projects = typeof PROJECTS !== "undefined" ? PROJECTS : [];
+    let current = "Todos";
 
-    if (projects.length === 0) {
-      const empty = document.createElement("p");
-      empty.className = "empty";
-      empty.textContent = "Projetos em breve.";
-      container.appendChild(empty);
-      return;
+    function render() {
+      filters.innerHTML = FILTERS.map((f) =>
+        `<button type="button" id="f-${f}" aria-pressed="${f === current}">${f}</button>`).join("");
+
+      const visible = projects.filter((p) => current === "Todos" || p.lang === current);
+      grid.innerHTML = visible.length === 0
+        ? "<p class=\"empty\">Projetos em breve.</p>"
+        : visible.map((p) => `
+          <a class="card" href="${escapeHtml(p.url)}" target="_blank" rel="noopener">
+            <div class="top"><span class="lang"><i style="background:${LANGUAGE_COLORS[p.lang] || "#9fa3aa"}"></i>${escapeHtml(p.lang || "")}</span><span class="arrow">↗</span></div>
+            <h3>${escapeHtml(p.name)}</h3>
+            <p>${escapeHtml(p.description)}</p>
+            <div class="tags">${(p.tags || []).map((t) => `<span>${escapeHtml(t)}</span>`).join("")}</div>
+          </a>`).join("");
     }
 
-    projects.forEach(function (project) {
-      container.appendChild(createProjectCard(project));
+    filters.addEventListener("click", (event) => {
+      const button = event.target.closest("button");
+      if (!button) return;
+      current = button.textContent;
+      render();
+      document.getElementById("f-" + current).focus();
+    });
+    render();
+  }
+
+  function setupCopyEmail() {
+    const button = document.getElementById("copy");
+    button.addEventListener("click", async () => {
+      try {
+        await navigator.clipboard.writeText(EMAIL);
+        button.textContent = "E-mail copiado";
+      } catch (error) {
+        button.textContent = EMAIL;
+      }
+      setTimeout(() => { button.textContent = "Copiar e-mail"; }, 2200);
     });
   }
 
-  renderProjects();
-  document.getElementById("year").textContent = new Date().getFullYear();
+  renderEducation();
+  setupProjects();
+  setupCopyEmail();
 })();

@@ -1,90 +1,119 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Portfólio pessoal | Cíntia Belém</title>
-  <meta name="description" content="Desenvolvedora backend em Java, Kotlin e Spring, com microsserviços e monolitos.">
-  <link rel="stylesheet" href="css/style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfólio pessoal | Cíntia Belém</title>
+<meta name="description" content="Desenvolvedora backend em Java, Kotlin e Spring, em microsserviços e monolitos.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <nav class="site-nav">
-    <div class="container">
-      <ul>
-        <li><a href="#sobre">Sobre</a></li>
-        <li><a href="#formacao">Formação</a></li>
-        <li><a href="#projetos">Projetos</a></li>
-        <li><a href="#contato">Contato</a></li>
-      </ul>
-    </div>
-  </nav>
 
-  <header class="hero">
-    <div class="container">
-      <p class="eyebrow">Desenvolvedora Backend</p>
-      <h1>Cíntia Belém</h1>
-      <p class="lead">Desenvolvedora backend em Java e Kotlin, com Spring, em microsserviços e monolitos.</p>
-      <div class="hero-links">
-        <a class="btn btn-primary" href="#contato">Entrar em contato</a>
-        <a class="btn" href="https://github.com/cintiambelem" target="_blank" rel="noopener">GitHub</a>
-      </div>
-    </div>
-  </header>
+<nav>
+  <div class="wrap">
+    <a class="logo" href="#topo"><i></i><span>Cíntia Belém</span></a>
+    <ul>
+      <li><a href="#sobre">Sobre</a></li>
+      <li><a href="#formacao">Formação</a></li>
+      <li><a href="#projetos">Projetos</a></li>
+      <li><a href="#contato">Contato</a></li>
+    </ul>
+  </div>
+</nav>
 
-  <main>
-    <section id="sobre" class="section section-alt">
-      <div class="container prose">
+<header class="hero" id="topo">
+  <div class="txt">
+    <p class="role">Desenvolvedora backend</p>
+    <h1>Cíntia Belém</h1>
+    <p class="lead">Construo serviços em Java e Kotlin com Spring, em microsserviços e monolitos.</p>
+    <div class="cta">
+      <a class="btn pri" href="#projetos">Ver projetos</a>
+      <a class="btn" href="#contato">Entrar em contato</a>
+    </div>
+    <div class="stack"><span>Java</span><span>Kotlin</span><span>Spring Boot</span><span>Microsserviços</span><span>SQL Server</span></div>
+  </div>
+  <div class="art" aria-hidden="true">
+    <div class="code">
+      <div class="bar"><b></b><b></b><b></b><em>ContactController.kt</em></div>
+<pre><span class="a">@RestController</span>
+<span class="k">class</span> <span class="f">ContactController</span>(
+    <span class="k">private val</span> profile: <span class="f">Profile</span>
+) {
+    <span class="a">@GetMapping</span>(<span class="s">"/contact"</span>)
+    <span class="k">fun</span> <span class="f">contact</span>() = mapOf(
+        <span class="s">"github"</span>   to profile.github,
+        <span class="s">"linkedin"</span> to profile.linkedin,
+        <span class="s">"open"</span>     to <span class="k">true</span>
+    )
+}</pre>
+    </div>
+    <div class="badge"><i></i>Aberta a oportunidades</div>
+  </div>
+</header>
+
+<section class="band" id="sobre">
+  <div class="wrap">
+    <div class="sobre">
+      <div>
         <h2>Sobre</h2>
-        <p>Profissional com 8 anos de experiência na área de gestão da informação e o mercado de ensino superior,
-          atendimento de discentes e docentes, treinamento de equipes e de estudantes/professores, elaboração de
-          relatórios, planilhas e dashboards, liderança de equipes, assistência em planejamento orçamentário do
-          setor, mapeamento de processos, elaboração de manuais internos.</p>
-        <p>Carioca, nascida no subúrbio nos melhores dias, fã de Milton Nascimento e eterna caçadora de si. Hoje
-          está como desenvolvedora de software, mas já esteve como revisora de textos, técnica de informática,
-          bibliotecária, normalizadora, garçonete, vendedora… Acredita na transformação social por meio da educação
-          e entende a tecnologia como um condutor de mudanças.</p>
+        <p class="big">Da gestão da informação ao código: <mark>tecnologia como condutora de mudanças</mark>.</p>
       </div>
-    </section>
-
-    <section id="formacao" class="section">
-      <div class="container prose">
-        <h2>Formação</h2>
-        <p>Graduanda em Análise e Desenvolvimento de Sistemas pela UNINTER, pós-graduada em Big Data e Inteligência
-          de Mercado pela ESPM e bacharel em Biblioteconomia pela UNIRIO.</p>
+      <div class="body">
+        <p>Sou desenvolvedora backend e trabalho com Java, Kotlin e Spring, em microsserviços e monolitos.</p>
+        <p>Cheguei ao código depois de 8 anos em gestão da informação no ensino superior, onde liderei equipes, treinei pessoas, mapeei processos e transformei dados em relatórios e dashboards. Essa bagagem aparece no meu jeito de desenvolver: atenção à organização da informação, à documentação e a quem vai usar o sistema.</p>
+        <p>Sou carioca do subúrbio, fã de Milton Nascimento e eterna caçadora de mim. Já fui revisora de textos, técnica de informática, bibliotecária, normalizadora, garçonete e vendedora. Acredito na transformação social pela educação e vejo a tecnologia como condutora dessas mudanças.</p>
       </div>
-    </section>
-
-    <section id="projetos" class="section section-alt">
-      <div class="container">
-        <h2>Projetos</h2>
-        <p class="section-intro">Projetos em Java, Kotlin e Spring disponíveis no meu GitHub.</p>
-        <div id="project-list" class="grid"></div>
-        <p class="more">
-          <a href="https://github.com/cintiambelem?tab=repositories" target="_blank" rel="noopener">Ver todos os repositórios →</a>
-        </p>
-      </div>
-    </section>
-
-    <section id="contato" class="section">
-      <div class="container">
-        <h2>Contato</h2>
-        <p class="section-intro">Aberta a conversas sobre oportunidades e projetos backend.</p>
-        <ul class="contact-list">
-          <li><a href="mailto:cintiambelem@gmail.com">E-mail</a></li>
-          <li><a href="https://www.linkedin.com/in/cintiambelem/" target="_blank" rel="noopener">LinkedIn</a></li>
-          <li><a href="https://github.com/cintiambelem" target="_blank" rel="noopener">GitHub</a></li>
-        </ul>
-      </div>
-    </section>
-  </main>
-
-  <footer class="footer">
-    <div class="container">
-      <p>Desenvolvido por Cíntia Belém · © <span id="year"></span></p>
     </div>
-  </footer>
+    <div class="facts">
+      <div><strong>8 anos</strong><span>em gestão da informação e ensino superior</span></div>
+      <div><strong>Java + Kotlin</strong><span>com Spring no backend</span></div>
+      <div><strong>3 formações</strong><span>tecnologia, dados e biblioteconomia</span></div>
+    </div>
+  </div>
+</section>
 
-  <script src="js/projects.js"></script>
-  <script src="js/script.js"></script>
+<section class="band alt" id="formacao">
+  <div class="wrap">
+    <h2>Formação</h2>
+    <div class="edu" id="edu"></div>
+  </div>
+</section>
+
+<section class="band" id="projetos">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <h2>Projetos</h2>
+        <p>Repositórios em Java, Kotlin e Spring no GitHub.</p>
+      </div>
+      <div class="filters" id="filters" role="group" aria-label="Filtrar por linguagem"></div>
+    </div>
+    <div class="grid" id="grid"></div>
+  </div>
+</section>
+
+<section class="band contact" id="contato">
+  <div class="wrap">
+    <div>
+      <h2>Vamos <span>conversar</span>?</h2>
+      <p>Aberta a conversas sobre oportunidades e projetos backend. O caminho mais rápido é o LinkedIn.</p>
+    </div>
+    <div class="links">
+      <a href="https://www.linkedin.com/in/cintiambelem/" target="_blank" rel="noopener"><span><small>LinkedIn</small><strong>in/cintiambelem</strong></span><span>↗</span></a>
+      <a href="https://github.com/cintiambelem" target="_blank" rel="noopener"><span><small>GitHub</small><strong>@cintiambelem</strong></span><span>↗</span></a>
+      <a href="mailto:cintiambelem@gmail.com"><span><small>E-mail</small><strong>cintiambelem@gmail.com</strong></span><span>→</span></a>
+      <button class="copy" id="copy" type="button">Copiar e-mail</button>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap"><span>Desenvolvido por Cíntia Belém</span><span>Publicado no GitHub Pages</span></div>
+</footer>
+
+<script src="js/projects.js"></script>
+<script src="js/script.js"></script>
 </body>
 </html>
