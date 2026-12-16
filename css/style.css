@@ -125,3 +125,20 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;
 .avatar{flex:none;width:48px;height:48px;border-radius:50%;background:var(--y);color:var(--yink);display:grid;place-items:center;font-weight:800}
 .rec strong{display:block;font-weight:700}
 .rec small{display:block;font-size:13px;color:var(--mute);line-height:1.45}
+
+.award{display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr);border-radius:20px;overflow:hidden;border:1px solid var(--line);background:var(--card);margin-top:28px}
+.place{background:var(--y);color:var(--yink);display:flex;flex-direction:column;align-items:center;justify-content:center;padding:32px 16px;position:relative;overflow:hidden}
+.place::after{content:"";position:absolute;width:220px;height:220px;border-radius:50%;background:var(--y2);opacity:.7;right:-90px;bottom:-110px}
+.place strong{position:relative;z-index:1;font-size:clamp(64px,8vw,96px);font-weight:800;line-height:1;letter-spacing:-.04em}
+.place span{position:relative;z-index:1;font-weight:700;font-size:18px}
+.award-body{padding:clamp(24px,3.5vw,44px);display:grid;gap:14px}
+.award-event{font-size:14px;font-weight:600;color:var(--mute)}
+.award h3{font-size:clamp(26px,3vw,34px)}
+.award-body>p:not(.award-event){color:var(--mute);max-width:46em}
+.award-cols{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:28px;margin-top:10px;padding-top:20px;border-top:1px solid var(--line)}
+.award h4{margin:0 0 10px;font-size:15px;font-weight:700}
+.award ul{margin:0;padding:0;list-style:none;display:grid;gap:8px}
+.award li{padding-left:20px;position:relative;color:var(--mute);font-size:15px}
+.award li::before{content:"";position:absolute;left:0;top:.6em;width:8px;height:8px;border-radius:50%;background:var(--y)}
+.award-cols p{color:var(--mute);font-size:15px}
+@media(max-width:860px){.award,.award-cols{grid-template-columns:minmax(0,1fr)}.place{flex-direction:row;gap:12px;padding:24px}}
