@@ -142,3 +142,4 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;
 .award li::before{content:"";position:absolute;left:0;top:.6em;width:8px;height:8px;border-radius:50%;background:var(--y)}
 .award-cols p{color:var(--mute);font-size:15px}
 @media(max-width:860px){.award,.award-cols{grid-template-columns:minmax(0,1fr)}.place{flex-direction:row;gap:12px;padding:24px}}
+.award-link{justify-self:start;margin-top:8px}
