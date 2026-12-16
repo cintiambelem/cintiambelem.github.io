@@ -8,7 +8,8 @@ const RECOMMENDATIONS = [
     date: "Julho de 2025",
     text: [
       "Trabalhei com a Cíntia em projetos desafiadores e desde o início, ela se destacou por sua flexibilidade para aprender e se adaptar a diferentes demandas e tecnologias, sempre com uma postura proativa e colaborativa.",
-      "Além da sua sólida capacidade técnica, a Cíntia demonstrou um ótimo senso estratégico, compreendendo o impacto das entregas no negócio como um todo. Sua disponibilidade para apoiar a equipe e sua…"
+      "Além da sua sólida capacidade técnica, a Cíntia demonstrou um ótimo senso estratégico, compreendendo o impacto das entregas no negócio como um todo. Sua disponibilidade para apoiar a equipe e sua postura de parceria foram fundamentais para o bom andamento do nosso trabalho.",
+      "A Cíntia é comprometida, inteligente e com uma visão além do código. Recomendo!"
     ]
   },
   {
