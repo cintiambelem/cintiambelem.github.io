@@ -112,17 +112,21 @@
     const container = document.getElementById("recs");
     const items = typeof RECOMMENDATIONS !== "undefined" ? RECOMMENDATIONS : [];
     const initials = (name) => name.split(" ").filter(Boolean).map((w) => w[0]).slice(0, 2).join("").toUpperCase();
-    const note = t("recommendations.originalNote");
-    // Quotes stay in the author's original language (pt-BR), so screen readers pronounce them correctly.
-    container.innerHTML = items.map((r) => `
+    const note = t("recommendations.translationNote");
+    // Translated quotes are flagged, since the authors wrote them in Portuguese.
+    container.innerHTML = items.map((r) => {
+      const paragraphs = localize(r.text);
+      const translated = language !== "pt" && !Array.isArray(r.text);
+      return `
       <figure class="rec">
-        <blockquote lang="pt-BR">${r.text.map((paragraph) => `<p>${escapeHtml(paragraph)}</p>`).join("")}</blockquote>
-        ${note ? `<p class="rec-note">${escapeHtml(note)}</p>` : ""}
+        <blockquote>${paragraphs.map((paragraph) => `<p>${escapeHtml(paragraph)}</p>`).join("")}</blockquote>
+        ${translated && note ? `<p class="rec-note">${escapeHtml(note)}</p>` : ""}
         <figcaption>
           <span class="avatar" aria-hidden="true">${escapeHtml(initials(r.author))}</span>
           <span><strong>${escapeHtml(r.author)}</strong><small>${escapeHtml(r.role)}</small><small>${escapeHtml(localize(r.relation))} · ${escapeHtml(localize(r.date))}</small></span>
         </figcaption>
-      </figure>`).join("");
+      </figure>`;
+    }).join("");
   }
 
   function setupCopyEmail() {
